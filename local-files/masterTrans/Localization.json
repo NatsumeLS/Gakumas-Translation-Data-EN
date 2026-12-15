@@ -282,6 +282,18 @@
       "description": "#祝学マス2周年 #初星学園通知表"
     },
     {
+      "id": "refine.retire.description",
+      "description": "Retire from TOPS and return to Home?\\n<color=#u:Negative>※ Your current TOPS data will be deleted\\n※The “Earn Rank 〇” mission will not be counted as complete</color>"
+    },
+    {
+      "id": "refine.retire.description_home",
+      "description": "Retire from TOPS?\\n<color=#u:Negative>※ Your current TOPS data will be deleted\\n※ The “Earn Rank 〇” mission will not be counted as complete</color>"
+    },
+    {
+      "id": "refine.schedule.step.setup.description",
+      "description": "Use P-Points to upgrade, delete, change, or customize skill cards; exchange P-Drinks; and restore or increase your max Stamina."
+    },
+    {
       "id": "research_event.target_idol_sheet.description",
       "description": "Only P-idols eligible can challenge the event mode."
     },
@@ -360,54 +372,6 @@
     {
       "id": "setting.produce.support_event_produce_card_upgrade",
       "description": "Obtain upgraded skill card"
-    },
-    {
-      "id": "setting.refine.confirm",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_confirm",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_confirm.description",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm.description",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.reroll_confirm",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.reroll_confirm.description",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.setup_exit_confirm",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.setup_exit_confirm.description",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.setup_reroll_confirm",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.refine.confirm.setup_reroll_confirm.description",
-      "description": "Preparing"
-    },
-    {
-      "id": "setting.top.tab.refine",
-      "description": "Preparing"
     },
     {
       "id": "shop.need_init.description",
