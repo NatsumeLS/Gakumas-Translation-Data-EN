@@ -79,6 +79,24 @@
       "bottomAppealText": "{0}x More"
     },
     {
+      "id": "gasha_button_01120-select-pickup-001",
+      "order": 1,
+      "name": "Paid 10-Time gacha",
+      "description": "Paid 10-Time gacha",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": "{0}x More"
+    },
+    {
+      "id": "gasha_button_01120-ssr-50-001",
+      "order": 1,
+      "name": "Pull Once",
+      "description": "Paid 1x Gacha Pull",
+      "appealText": "Once Only",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button_animate-ssr-00630",
       "order": 1,
       "name": "Paid 10-Time gacha",
@@ -655,6 +673,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_button-01120-wednesday-001-ticket-01",
+      "order": 1,
+      "name": "Pull with Ticket",
+      "description": "Pull with Ticket",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button-640-fes",
       "order": 1,
       "name": "5-Times Gacha",
@@ -674,6 +701,15 @@
     },
     {
       "id": "gasha_button-continuous-002",
+      "order": 2,
+      "name": "Pull using Items",
+      "description": "Unlimited Pull Gacha",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button-continuous-003",
       "order": 2,
       "name": "Pull using Items",
       "description": "Unlimited Pull Gacha",
@@ -1078,6 +1114,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_ticket_ssr_button-13",
+      "order": 1,
+      "name": "Pull using a New Year Celebration Guaranteed SSR Gacha Ticket",
+      "description": "Guaranteed SSR 1-Pull",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_ticket_ssr_button-5",
       "order": 1,
       "name": "1.5th Anniversary SSR Guaranteed Gacha Ticket",
@@ -1123,10 +1168,28 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha-ticket-ssr-idol-livetour_button-01",
+      "order": 1,
+      "name": "Pull using a Live Tour Limited Guaranteed SSR Produce Idol Gacha Ticket",
+      "description": "Live Tour Limited Guaranteed SSR Idol Single Pull",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha-ticket-ssr-idol-seasons_button-01",
       "order": 1,
       "name": "Pull using Season-Limited SSR P-Idol Guaranteed Gacha Ticket",
       "description": "Season-Limited SSR Idol Guaranteed Single Pull",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha-ticket-ssr-support-livetour_button-01",
+      "order": 1,
+      "name": "Pull using a Live Tour Limited Guaranteed SSR Support Card Gacha Ticket",
+      "description": "Live Tour Limited Guaranteed SSR Support Card Single Pull",
       "appealText": "",
       "highAppealText": "",
       "bottomAppealText": ""
